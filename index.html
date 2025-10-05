@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>False Signal Detection in Exoplanet Transit Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>False Signal Detection in Exoplanet Transit Detection</h1>
+        <nav>
+            <a href="#intro">Introduction</a>
+            <a href="#false-signals">False Signals</a>
+            <a href="#visualization">Visualization</a>
+            <a href="#detection-methods">Detection Methods</a>
+            <a href="#references">References</a>
+        </nav>
+    </header>
+    <section id="intro">
+        <h2>Introduction</h2>
+        <p>
+            The transit method is one of the primary techniques used to discover exoplanets by observing the dip in brightness as a planet passes in front of its host star. However, not all dips indicate real exoplanets—false signals can arise due to various astrophysical and instrumental causes.
+        </p>
+    </section>
+    <section id="false-signals">
+        <h2>Common False Signals</h2>
+        <ul>
+            <li><strong>Stellar Activity:</strong> Starspots or flares on the stellar surface can mimic transit-like dips.</li>
+            <li><strong>Instrumental Noise:</strong> Detector artifacts or data reduction errors may cause spurious signals.</li>
+            <li><strong>Eclipsing Binaries:</strong> Background or bound binary stars can produce similar light curve signatures.</li>
+            <li><strong>Systematic Trends:</strong> Variations due to spacecraft motion, weather, or data processing.</li>
+        </ul>
+    </section>
+    <section id="visualization">
+        <h2>Interactive Light Curve Visualization</h2>
+        <div>
+            <label>
+                <input type="checkbox" id="addFalseSignal" checked>
+                Add False Signal
+            </label>
+        </div>
+        <canvas id="lightCurveCanvas" width="600" height="300"></canvas>
+        <p>
+            Toggle the checkbox to see how a false signal can appear in a light curve. True planetary transits are regular and repeatable, while false signals may be irregular or inconsistent.
+        </p>
+    </section>
+    <section id="detection-methods">
+        <h2>Detection Methods</h2>
+        <ul>
+            <li><strong>Statistical Analysis:</strong> Assessing the periodicity, depth, and duration of dips to filter out false signals.</li>
+            <li><strong>Follow-up Observations:</strong> Using ground-based telescopes or other methods to confirm planetary nature.</li>
+            <li><strong>Machine Learning:</strong> Training algorithms to classify real vs. false transits based on known datasets.</li>
+            <li><strong>Multi-wavelength Checks:</strong> Observing in different bands to distinguish stellar activity from planetary transits.</li>
+        </ul>
+    </section>
+    <section id="references">
+        <h2>References & Further Reading</h2>
+        <ul>
+            <li><a href="https://exoplanets.nasa.gov/alien-worlds/ways-to-find-a-planet/" target="_blank">NASA: Ways to Find a Planet</a></li>
+            <li><a href="https://arxiv.org/abs/1806.00578" target="_blank">False Positive Probabilities for All Kepler Objects of Interest (arXiv)</a></li>
+            <li><a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank">NASA Exoplanet Archive</a></li>
+        </ul>
+    </section>
+    <footer>
+        <p>&copy; 2025 False Signal Detection Demo</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
